@@ -1,2 +1,2 @@
 # Apresentação Pessoal
-Sou o Filipe Costa, estudante de ciência da computação na Universidade Presbiteriana Mackenzie. Atualmente, estou no quarto semestre do curso e busco desenvolver novas habilidades todos os dias, principalmente no contexto da tecnologia. Tenho bastante interesse por áreas como segurança cibernética e inteligência artificial.
+Sou o Filipe Costa, estudante de ciência da computação na Universidade Presbiteriana Mackenzie. Atualmente, estou no quarto semestre do curso e busco desenvolver novas habilidades todos os dias, principalmente no contexto da tecnologia. Além disso, tenho bastante interesse por áreas como segurança cibernética e inteligência artificial. 
