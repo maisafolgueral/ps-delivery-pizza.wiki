@@ -7,4 +7,16 @@
 |Maisa Folgueral                |32121385            |
 |Raphael Vinicius Costa Alencar |32195451            |
 
+## Entrega em Grupo
+[**Apresentação em Grupo**](https://github.com/maisafolgueral/ps-delivery-pizza/wiki/Apresenta%C3%A7%C3%A3o-do-Projeto)
+
+[**Diagramas do Projeto**](https://github.com/maisafolgueral/ps-delivery-pizza/wiki/Diagramas-do-Projeto)
+
+## Entrega Individual
+[**FILIPE COSTA PEREIRA**](https://github.com/maisafolgueral/ps-delivery-pizza/wiki/FILIPE-COSTA-PEREIRA)
+
+[**MAISA FOLGUERAL**](https://github.com/maisafolgueral/ps-delivery-pizza/wiki/MAISA-FOLGUERAL)
+
+[**RAPHAEL VINICIUS COSTA ALENCAR**](https://github.com/maisafolgueral/ps-delivery-pizza/wiki/RAPHAEL-VINICIUS-COSTA-ALENCAR)
+
 
