@@ -8,7 +8,7 @@
 |Raphael Vinicius Costa Alencar |32195451            |
 
 ## Entrega em Grupo
-[**Apresentação em Grupo**](https://github.com/maisafolgueral/ps-delivery-pizza/wiki/Apresenta%C3%A7%C3%A3o-do-Projeto)
+[**Apresentação do Projeto**](https://github.com/maisafolgueral/ps-delivery-pizza/wiki/Apresenta%C3%A7%C3%A3o-do-Projeto)
 
 [**Diagramas do Projeto**](https://github.com/maisafolgueral/ps-delivery-pizza/wiki/Diagramas-do-Projeto)
 
