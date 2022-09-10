@@ -3,3 +3,17 @@ Olá, sou a Maisa Folgueral, estudante do 4º semestre de Ciência da Computaç�
 
 ## Especificação do Caso de Uso
 ### Caso de Uso - Realizar Entrega
+![](https://github.com/maisafolgueral/ps-delivery-pizza/blob/main/maisa/Caso%20de%20Uso%20-%20Realizar%20Entrega.jpg?raw=true)
+
+### Regras de Negócio
+![](https://github.com/maisafolgueral/ps-delivery-pizza/blob/main/maisa/Regras%20de%20Neg%C3%B3cio%20-%20Realizar%20Entrega.jpg?raw=true)
+
+### Fluxo Principal
+![](https://github.com/maisafolgueral/ps-delivery-pizza/blob/main/maisa/Fluxo%20Principal%20-%20Realizar%20Entrega.jpg?raw=true)
+
+### Fluxo Alternativo
+![](https://github.com/maisafolgueral/ps-delivery-pizza/blob/main/maisa/Fluxo%20Alternativo%20-%20Realizar%20Entrega%201.0.jpg?raw=true)
+![](https://github.com/maisafolgueral/ps-delivery-pizza/blob/main/maisa/Fluxo%20Alternativo%20-%20Realizar%20Entrega%202.0.jpg?raw=true)
+
+### Fluxo de Exceção
+![](https://github.com/maisafolgueral/ps-delivery-pizza/blob/main/maisa/Fluxo%20de%20Excecao%20-%20Realizar%20Entrega.jpg?raw=true)
