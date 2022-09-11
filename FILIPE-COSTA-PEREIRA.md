@@ -10,5 +10,5 @@ Sou o Filipe Costa, estudante de ciência da computação na Universidade Presbi
 
 ### Fluxo Alternativo
 ![](https://github.com/maisafolgueral/ps-delivery-pizza/blob/main/Filipe/use-case_alt-flow_step-2.png?raw=true)
-![](https://github.com/maisafolgueral/ps-delivery-pizza/blob/main/Filipe/use-case_alt-flow_step-3.png?raw=true)
-![](https://github.com/maisafolgueral/ps-delivery-pizza/blob/main/Filipe/use-case_alt-flow_step-5.png?raw=true)
+![](https://github.com/maisafolgueral/ps-delivery-pizza/blob/main/Filipe/use-case_alt-flow_step-3--v2.png?raw=true)
+![](https://github.com/maisafolgueral/ps-delivery-pizza/blob/main/Filipe/use-case_alt-flow_step-5--v2.png?raw=true)
