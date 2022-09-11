@@ -6,7 +6,7 @@ Olá, sou a Maisa Folgueral, estudante do 4º semestre de Ciência da Computaç�
 ![](https://github.com/maisafolgueral/ps-delivery-pizza/blob/main/maisa/Caso%20de%20Uso%20-%20Realizar%20Entrega.png?raw=true)
 
 ### Fluxo Principal
-![](https://github.com/maisafolgueral/ps-delivery-pizza/blob/main/maisa/Fluxo%20Principal%20-%20Realizar%20Entrega.jpg?raw=true)
+![](https://github.com/maisafolgueral/ps-delivery-pizza/blob/main/maisa/Fluxo%20Principal%20-%20Realizar%20Entrega.png?raw=true)
 
 ### Fluxo Alternativo
 ![](https://github.com/maisafolgueral/ps-delivery-pizza/blob/main/maisa/Fluxo%20Alternativo%20-%20Realizar%20Entrega%201.0.jpg?raw=true)
