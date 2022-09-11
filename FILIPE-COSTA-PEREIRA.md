@@ -6,11 +6,9 @@ Sou o Filipe Costa, estudante de ciência da computação na Universidade Presbi
 ![](https://github.com/maisafolgueral/ps-delivery-pizza/blob/main/Filipe/use-case.png?raw=true)
 
 ### Fluxo Principal
-![](https://github.com/maisafolgueral/ps-delivery-pizza/blob/main/Filipe/use-case_main-flow.png?raw=true)
+![](https://github.com/maisafolgueral/ps-delivery-pizza/blob/main/Filipe/use-case_main-flow--v2.png?raw=true)
 
 ### Fluxo Alternativo
 ![](https://github.com/maisafolgueral/ps-delivery-pizza/blob/main/Filipe/use-case_alt-flow_step-2.png?raw=true)
 ![](https://github.com/maisafolgueral/ps-delivery-pizza/blob/main/Filipe/use-case_alt-flow_step-3.png?raw=true)
-
-### Fluxo de Exceção
-![](https://github.com/maisafolgueral/ps-delivery-pizza/blob/main/Filipe/use-case_exc-flow_step-5.png?raw=true)
+![](https://github.com/maisafolgueral/ps-delivery-pizza/blob/main/Filipe/use-case_alt-flow_step-5.png?raw=true)
