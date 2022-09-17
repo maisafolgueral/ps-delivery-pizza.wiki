@@ -6,7 +6,7 @@ Olá, me chamo Raphael Vinícius Costa Alencar, estou cursando Ciência da Compu
 
 # Especificação do Caso de Uso
 
-### Informações
+### Caso de Uso - Notificar Entregador
 
 ![](https://github.com/maisafolgueral/ps-delivery-pizza/blob/main/Raphael/Informa%C3%A7%C3%B5es_v2.png?raw=true)
 
