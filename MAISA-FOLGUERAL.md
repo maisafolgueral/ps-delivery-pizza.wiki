@@ -12,4 +12,4 @@ Olá, sou a Maisa Folgueral, estudante do 4º semestre de Ciência da Computaç�
 ![](https://github.com/maisafolgueral/ps-delivery-pizza/blob/main/maisa/Fluxo%20Principal%20-%20Realizar%20Entrega%20-%20v2.png?raw=true)
 
 ### Fluxo Alternativo
-![]()
+![](https://github.com/maisafolgueral/ps-delivery-pizza/blob/main/maisa/Fluxo%20Alternativo%20-%20Realizar%20Entrega%20-%20v2.png?raw=true)
