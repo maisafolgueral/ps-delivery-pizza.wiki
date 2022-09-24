@@ -15,7 +15,14 @@ Olá, sou a Maisa Folgueral, estudante do 4º semestre de Ciência da Computaç�
 ![](https://github.com/maisafolgueral/ps-delivery-pizza/blob/main/maisa/Fluxo%20Alternativo%20-%20Realizar%20Entrega%20-%20v2.png?raw=true)
 
 ## Protótipo
+### Entregador inicia a entrega
 <img src="https://github.com/maisafolgueral/ps-delivery-pizza/blob/main/maisa/realizar-entrega--1.png?raw=true" height="550">
+
+### Aplicativo mostra entregador a caminho
 <img src="https://github.com/maisafolgueral/ps-delivery-pizza/blob/main/maisa/realizar-entrega--2.png?raw=true" height="550">
+
+### Entregador chega ao endereço informado para realizar entrega
 <img src="https://github.com/maisafolgueral/ps-delivery-pizza/blob/main/maisa/realizar-entrega--3.png?raw=true" height="550">
+
+### Entrega é finalizada e é registrada a taxa de entrega
 <img src="https://github.com/maisafolgueral/ps-delivery-pizza/blob/main/maisa/realizar-entrega--4.png?raw=true" height="550">
