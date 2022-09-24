@@ -14,3 +14,14 @@ Sou o Filipe Costa, estudante de ciência da computação na Universidade Presbi
 ### Fluxo Alternativo
 ![](https://github.com/maisafolgueral/ps-delivery-pizza/blob/main/Filipe/use-case_alt-flow_step-3--v3.png?raw=true) <br/>
 ![](https://github.com/maisafolgueral/ps-delivery-pizza/blob/main/Filipe/use-case_alt-flow_step-4.png?raw=true)
+
+## Protótipo
+
+### Pizzaria chama entregador <br/>
+<img src="https://github.com/maisafolgueral/ps-delivery-pizza/blob/main/Filipe/solicitar-entrega--1.png?raw=true" height="550"> <br/>
+
+### Entregador aceita ou recusa <br/>
+<img src="https://github.com/maisafolgueral/ps-delivery-pizza/blob/main/Filipe/solicitar-entrega--2.png?raw=true" height="550"> <br/>
+
+### Pizzaria acompanha entregador <br/>
+<img src="https://github.com/maisafolgueral/ps-delivery-pizza/blob/main/Filipe/solicitar-entrega--3.png?raw=true" height="550"> <br/>
