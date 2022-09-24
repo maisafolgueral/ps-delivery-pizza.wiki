@@ -6,17 +6,22 @@ Olá, me chamo Raphael Vinícius Costa Alencar, estou cursando Ciência da Compu
 
 # Especificação do Caso de Uso
 
-### Caso de Uso - Notificar Entregador
+### Caso de Uso - Fazer Check-in
 
-![](https://github.com/maisafolgueral/ps-delivery-pizza/blob/main/Raphael/Informa%C3%A7%C3%B5es_v2.png?raw=true)
+![](https://github.com/maisafolgueral/ps-delivery-pizza/blob/main/Raphael/Informa%C3%A7%C3%B5es_v3.png?raw=true)
+
+### Regras de Negócios
+
+![](https://github.com/maisafolgueral/ps-delivery-pizza/blob/main/Raphael/Regras%20de%20Neg%C3%B3cios%203.png?raw=true)
 
 ### Fluxo Principal
 
-![](https://github.com/maisafolgueral/ps-delivery-pizza/blob/main/Raphael/Fluxo%20Principal_v2.png?raw=true)
+![](https://github.com/maisafolgueral/ps-delivery-pizza/blob/main/Raphael/Fluxo%20Principal_v3.png?raw=true)
 
-### Fluxo Alternativo
+### Fluxos Alternativos
 
-![](https://github.com/maisafolgueral/ps-delivery-pizza/blob/main/Raphael/Fluxo%20Alternativo%201_v2.png?raw=true)
+![](https://github.com/maisafolgueral/ps-delivery-pizza/blob/main/Raphael/Fluxo%20Alternativo%203.png?raw=true)<br/>
+![](https://github.com/maisafolgueral/ps-delivery-pizza/blob/main/Raphael/Fluxo%20Alternativo%203.1.png?raw=true)
 
 
 
