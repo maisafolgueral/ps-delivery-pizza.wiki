@@ -23,5 +23,14 @@ Olá, me chamo Raphael Vinícius Costa Alencar, estou cursando Ciência da Compu
 ![](https://github.com/maisafolgueral/ps-delivery-pizza/blob/main/Raphael/Fluxo%20Alternativo%203.png?raw=true)<br/>
 ![](https://github.com/maisafolgueral/ps-delivery-pizza/blob/main/Raphael/Fluxo%20Alternativo%203.1.png?raw=true)
 
+### Protótipo
+
+<div align="left">
+<img src="https://github.com/maisafolgueral/ps-delivery-pizza/blob/main/Raphael/fazer-checkin--1.png?raw=true" width="280px" />
+
+<img src="https://github.com/maisafolgueral/ps-delivery-pizza/blob/main/Raphael/fazer-checkin--2.png?raw=true" width="255px" />
+</div>
+
+
 
 
