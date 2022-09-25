@@ -31,7 +31,7 @@ Olá, me chamo Raphael Vinícius Costa Alencar, estou cursando Ciência da Compu
 
 ### Entregador: Confirma dados do pedido
 <div align="left">
-<img src="https://github.com/maisafolgueral/ps-delivery-pizza/blob/main/Raphael/fazer-checkin--2.png?raw=true" width="255px" />
+<img src="https://github.com/maisafolgueral/ps-delivery-pizza/blob/main/Raphael/fazer-checkin--2_v2.png?raw=true" width="280px" />
 </div>
 
 
