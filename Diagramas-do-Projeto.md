@@ -6,6 +6,6 @@
 
 ## Diagrama de Classes
 
-![](https://github.com/maisafolgueral/ps-delivery-pizza/blob/main/diagramas/class-diagram_v1.png?raw=true)
+![](https://github.com/maisafolgueral/ps-delivery-pizza/blob/main/diagramas/class-diagram_v2.png?raw=true)
 
-[Clique aqui para melhor visualização](https://github.com/maisafolgueral/ps-delivery-pizza/blob/main/diagramas/class-diagram_v1.png?raw=true)
+[Clique aqui para melhor visualização](https://github.com/maisafolgueral/ps-delivery-pizza/blob/main/diagramas/class-diagram_v2.png?raw=true)
