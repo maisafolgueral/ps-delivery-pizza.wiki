@@ -15,11 +15,11 @@ Olá, sou a Maisa Folgueral, estudante do 4º semestre de Ciência da Computaç�
 ![](https://github.com/maisafolgueral/ps-delivery-pizza/blob/main/maisa/Fluxo%20Alternativo%20-%20v3.png?raw=true)
 
 ## Protótipo
-### Entregador: Inicia a entrega
+### Visão do Entregador: Inicia a entrega
 <img src="https://github.com/maisafolgueral/ps-delivery-pizza/blob/main/maisa/realizar-entrega--1.png?raw=true" height="550"><br/>
-### Pizzaria: Acompanha o entregador a caminho
+### Visão da Pizzaria: Acompanha o entregador a caminho
 <img src="https://github.com/maisafolgueral/ps-delivery-pizza/blob/main/maisa/realizar-entrega--2%20v2.png?raw=true" height="550"><br/>
-### Pizzaria: Acompanha o entregador chegando ao endereço informado para realizar entrega
+### Visão da Pizzaria: Acompanha o entregador chegando ao endereço informado para realizar entrega
 <img src="https://github.com/maisafolgueral/ps-delivery-pizza/blob/main/maisa/realizar-entrega--3.png?raw=true" height="550"><br/>
-### Entregador: Entrega é finalizada e é registrada a taxa de entrega
+### Visão do Entregador: Entrega é finalizada e é registrada a taxa de entrega
 <img src="https://github.com/maisafolgueral/ps-delivery-pizza/blob/main/maisa/realizar-entrega--4%20v2.png?raw=true" height="550"><br/>
