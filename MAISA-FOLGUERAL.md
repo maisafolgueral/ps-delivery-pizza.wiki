@@ -12,7 +12,7 @@ Olá, sou a Maisa Folgueral, estudante do 4º semestre de Ciência da Computaç�
 ![](https://github.com/maisafolgueral/ps-delivery-pizza/blob/main/maisa/Fluxo%20principal%20-%20v2.png?raw=true)
 
 ### Fluxo Alternativo
-![](https://github.com/maisafolgueral/ps-delivery-pizza/blob/main/maisa/Fluxo%20Alternativo%20-%20Realizar%20Entrega%20-%20v2.png?raw=true)
+![](https://github.com/maisafolgueral/ps-delivery-pizza/blob/main/maisa/Fluxo%20Alternativo%20-%20v3.png?raw=true)
 
 ## Protótipo
 ### Entregador: Inicia a entrega
