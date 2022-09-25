@@ -18,8 +18,8 @@ Olá, sou a Maisa Folgueral, estudante do 4º semestre de Ciência da Computaç�
 ### Entregador: Inicia a entrega
 <img src="https://github.com/maisafolgueral/ps-delivery-pizza/blob/main/maisa/realizar-entrega--1.png?raw=true" height="550"><br/>
 ### Pizzaria: Acompanha o entregador a caminho
-<img src="https://github.com/maisafolgueral/ps-delivery-pizza/blob/main/maisa/realizar-entrega--2.png?raw=true" height="550"><br/>
+<img src="https://github.com/maisafolgueral/ps-delivery-pizza/blob/main/maisa/realizar-entrega--2%20v2.png?raw=true" height="550"><br/>
 ### Pizzaria: Acompanha o entregador chegando ao endereço informado para realizar entrega
 <img src="https://github.com/maisafolgueral/ps-delivery-pizza/blob/main/maisa/realizar-entrega--3.png?raw=true" height="550"><br/>
 ### Entregador: Entrega é finalizada e é registrada a taxa de entrega
-<img src="https://github.com/maisafolgueral/ps-delivery-pizza/blob/main/maisa/realizar-entrega--4.png?raw=true" height="550">
+<img src="https://github.com/maisafolgueral/ps-delivery-pizza/blob/main/maisa/realizar-entrega--4%20v2.png?raw=true" height="550">
