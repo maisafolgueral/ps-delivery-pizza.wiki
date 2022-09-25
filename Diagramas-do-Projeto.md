@@ -10,4 +10,5 @@
 
 [Clique aqui para melhor visualização](https://github.com/maisafolgueral/ps-delivery-pizza/blob/main/diagramas/class-diagram_v2.png?raw=true)
 
-#### Dicionário:
+### Dicionário:
+![](https://github.com/maisafolgueral/ps-delivery-pizza/blob/main/diagramas/Dicionario-v1.png?raw=true)
