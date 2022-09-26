@@ -19,7 +19,7 @@ Olá, sou a Maisa Folgueral, estudante do 4º semestre de Ciência da Computaç�
 <img src="https://github.com/maisafolgueral/ps-delivery-pizza/blob/main/maisa/realizar-entrega--1.png?raw=true" height="550"><br/>
 ### Visão da Pizzaria: Acompanha o entregador a caminho
 <img src="https://github.com/maisafolgueral/ps-delivery-pizza/blob/main/maisa/realizar-entrega--2%20v2.png?raw=true" height="550"><br/>
-### Visão da Pizzaria: Acompanha o entregador chegando ao endereço da entrega
+### Visão do Entregador: Acompanha o entregador chegando ao endereço da entrega
 <img src="https://github.com/maisafolgueral/ps-delivery-pizza/blob/main/maisa/realizar-entrega--3.png?raw=true" height="550"><br/>
 ### Visão do Pizzaria: Entrega é finalizada e é registrada a taxa de entrega para o Entregador
 <img src="https://github.com/maisafolgueral/ps-delivery-pizza/blob/main/maisa/realizar-entrega--4%20v2.png?raw=true" height="550"><br/>
