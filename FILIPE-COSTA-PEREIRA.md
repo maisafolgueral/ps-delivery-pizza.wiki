@@ -20,11 +20,29 @@ Sou o Filipe Costa, estudante de ciência da computação na Universidade Presbi
 
 ## Protótipo
 
-### Visão da Pizzaria: Chama entregador <br/>
+### Tela da Pizzaria
+Ao iniciar o aplicativo, a pizzaria clica em "Pizzaria". <br/><br/>
+<img src="https://github.com/maisafolgueral/ps-delivery-pizza/blob/main/Filipe/tela-inicial-global.png?raw=true" height="550"> <br/>
+
+### Tela da Pizzaria
+Em seguida, clica na opção "Solicitar entrega" <br/>
+para encontrar um entregador afiliado à rede em operação. <br/><br/>
+<img src="https://github.com/maisafolgueral/ps-delivery-pizza/blob/main/Filipe/tela-inicial-pizzaria.png?raw=true" height="550"> <br/>
+
+### Tela da Pizzaria
+Nesta etapa, a pizzaria informa o código do pedido. <br/>
+A partir do código do pedido, o sistema recupera o endereço da entrega. <br/>
+O aplicativo possui integração com o sistema de pedidos da pizzaria. <br/><br/>
 <img src="https://github.com/maisafolgueral/ps-delivery-pizza/blob/main/Filipe/solicitar-entrega--1.png?raw=true" height="550"> <br/>
 
-### Visão do Entregador: Aceita ou recusa solicitação para realizar entrega <br/>
+### Tela do entregador
+Após a pizzaria solicitar uma entrega, <br/>
+o sistema encontra um entregador e pergunta <br/>
+se ele aceita realizar uma entrega. <br/><br/>
 <img src="https://github.com/maisafolgueral/ps-delivery-pizza/blob/main/Filipe/solicitar-entrega--2.png?raw=true" height="550"> <br/>
 
-### Visão da Pizzaria: Acompanha entregador <br/>
+### Tela da pizzaria
+Caso o entregador aceite realizar uma entrega, <br/>
+o sistema apresenta à pizzaria os dados <br/>
+do entregador que está à caminho. <br/><br/>
 <img src="https://github.com/maisafolgueral/ps-delivery-pizza/blob/main/Filipe/solicitar-entrega--3--v2.png?raw=true" height="550"> <br/>
