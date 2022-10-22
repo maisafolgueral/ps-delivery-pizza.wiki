@@ -8,7 +8,7 @@ Olá, me chamo Raphael Vinícius Costa Alencar, estou cursando Ciência da Compu
 
 ### Caso de Uso - Fazer Check-in
 
-![](https://github.com/maisafolgueral/ps-delivery-pizza/blob/main/Raphael/Informa%C3%A7%C3%B5es_v3.png?raw=true)
+![](https://github.com/maisafolgueral/ps-delivery-pizza/blob/main/Raphael/Informa%C3%A7%C3%B5es_v4.png?raw=true)
 
 ### Regras de Negócios
 
@@ -16,12 +16,12 @@ Olá, me chamo Raphael Vinícius Costa Alencar, estou cursando Ciência da Compu
 
 ### Fluxo Principal
 
-![](https://github.com/maisafolgueral/ps-delivery-pizza/blob/main/Raphael/Fluxo%20Principal_v3.png?raw=true)
+![](https://github.com/maisafolgueral/ps-delivery-pizza/blob/main/Raphael/Fluxo%20Principal_v4.png?raw=true)
 
 ### Fluxos Alternativos
 
 ![](https://github.com/maisafolgueral/ps-delivery-pizza/blob/main/Raphael/Fluxo%20Alternativo%203.png?raw=true)<br/>
-![](https://github.com/maisafolgueral/ps-delivery-pizza/blob/main/Raphael/Fluxo%20Alternativo%203.1.png?raw=true)
+![](https://github.com/maisafolgueral/ps-delivery-pizza/blob/main/Raphael/Fluxo%20Alternativo%204.png?raw=true)
 
 ## Protótipo
 ### Visão da Pizzaria: Entregador realiza Check-in e informa código
