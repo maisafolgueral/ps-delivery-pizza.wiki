@@ -15,15 +15,21 @@ Olá, sou a Maisa Folgueral, estudante do 4º semestre de Ciência da Computaç�
 ![](https://github.com/maisafolgueral/ps-delivery-pizza/blob/main/maisa/Fluxo%20Alternativo%20-%20Realizar%20Entrega%20-%20v3.png?raw=true)
 
 ## Protótipo
-### Visão do Entregador: Inicia a entrega
-Após o Check-in na pizzaria e a confirmação do pedido (Caso de Uso - Fazer Check-in), o entregador inicia a entrega a partir desta tela.<br/><br/>
+### Tela do Entregador
+Aqui é onde o Entregador inicia a entrega.<br/>
+Isto ocorre após o Check-in na pizzaria e a confirmação do pedido (Caso de Uso - Fazer Check-in).<br/><br/>
 <img src="https://github.com/maisafolgueral/ps-delivery-pizza/blob/main/maisa/realizar-entrega--1.png?raw=true" height="550"><br/>
-### Visão da Pizzaria: Acompanha o entregador a caminho 
-Após o entregador clicar em iniciar entrega (tela anterior), a pizzaria verá está tela para poder acompanhar o entregador até o cliente. <br/><br/>
+### Tela da Pizzaria
+Aqui é onde a Pizzaria acompanha o entregador a caminho.<br/>
+Isto ocorre após o entregador iniciar entrega (tela anterior). <br/>
+A pizzaria verá está tela para poder acompanhar o entregador até o cliente. <br/><br/>
 <img src="https://github.com/maisafolgueral/ps-delivery-pizza/blob/main/maisa/realizar-entrega--2%20v2.png?raw=true" height="550"><br/>
-### Visão do Entregador: Adiciona o código do cliente
-Ao chegar no endereço de entrega, o entregador solicita o código do cliente, adiciona no aplicativo e finaliza a entrega.<br/><br/>
+### Tela do Entregador
+Esta tela aparece quando o entregador chega no endereço de entrega.<br/>
+Ele solicita e adiciona o código do cliente.<br/>
+Após isto, a entrega é finalizada.<br/><br/>
 <img src="https://github.com/maisafolgueral/ps-delivery-pizza/blob/main/maisa/realizar-entrega--3.png?raw=true" height="550"><br/>
-### Visão do Pizzaria: Entrega finalizada
-Entregador dá que a entrega é finalizada (tela anterior) e é registrada a taxa de entrega para o Entregador. <br/><br/>
+### Tela da Pizzaria
+A pizzaria vê está tela quando o entregador informa (na tela anterior) que a entrega foi finalizada.<br/>
+Logo após, é registrada a taxa de entrega para o Entregador. <br/><br/>
 <img src="https://github.com/maisafolgueral/ps-delivery-pizza/blob/main/maisa/realizar-entrega--4%20v2.png?raw=true" height="550"><br/>
