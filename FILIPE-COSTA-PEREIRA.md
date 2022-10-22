@@ -31,8 +31,9 @@ para encontrar um entregador afiliado à rede em operação. <br/><br/>
 
 ### Tela da Pizzaria
 Nesta etapa, a pizzaria informa o código do pedido. <br/>
-A partir do código do pedido, o sistema recupera o endereço da entrega. <br/>
-O aplicativo possui integração com o sistema de pedidos da pizzaria. <br/><br/>
+A partir do código do pedido, o sistema recupera o endereço da entrega <br/>
+e procura por um entregador. <br/> O aplicativo possui integração com o <br/>
+sistema de pedidos da pizzaria. <br/><br/>
 <img src="https://github.com/maisafolgueral/ps-delivery-pizza/blob/main/Filipe/solicitar-entrega--1.png?raw=true" height="550"> <br/>
 
 ### Tela do entregador
