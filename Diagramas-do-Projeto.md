@@ -1,6 +1,6 @@
 ## Diagrama de Casos de Uso
 
-![](https://github.com/maisafolgueral/ps-delivery-pizza/blob/main/diagramas/Diagrama%20de%20Caso%20de%20Uso%20-%20v2.png?raw=true)
+![](https://github.com/maisafolgueral/ps-delivery-pizza/blob/main/diagramas/use-case_v3.png?raw=true)
 
 [Clique aqui para melhor visualização](https://github.com/maisafolgueral/ps-delivery-pizza/blob/main/diagramas/Diagrama%20de%20Caso%20de%20Uso%20-%20v2.png?raw=true)
 
