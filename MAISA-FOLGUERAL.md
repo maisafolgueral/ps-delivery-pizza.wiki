@@ -16,10 +16,14 @@ Olá, sou a Maisa Folgueral, estudante do 4º semestre de Ciência da Computaç�
 
 ## Protótipo
 ### Visão do Entregador: Inicia a entrega
+Após o Check-in na pizzaria e a confirmação do pedido (Caso de Uso - Fazer Check-in), o entregador inicia a entrega a partir desta tela.<br/><br/>
 <img src="https://github.com/maisafolgueral/ps-delivery-pizza/blob/main/maisa/realizar-entrega--1.png?raw=true" height="550"><br/>
-### Visão da Pizzaria: Acompanha o entregador a caminho
+### Visão da Pizzaria: Acompanha o entregador a caminho 
+Após o entregador clicar em iniciar entrega (tela anterior), a pizzaria verá está tela para poder acompanhar o entregador até o cliente. <br/><br/>
 <img src="https://github.com/maisafolgueral/ps-delivery-pizza/blob/main/maisa/realizar-entrega--2%20v2.png?raw=true" height="550"><br/>
-### Visão do Entregador: Adiciona o código do cliente ao chegar no endereço da entrega 
+### Visão do Entregador: Adiciona o código do cliente
+Ao chegar no endereço de entrega, o entregador solicita o código do cliente, adiciona no aplicativo e finaliza a entrega.<br/><br/>
 <img src="https://github.com/maisafolgueral/ps-delivery-pizza/blob/main/maisa/realizar-entrega--3.png?raw=true" height="550"><br/>
-### Visão do Pizzaria: Entrega é finalizada e é registrada a taxa de entrega para o Entregador
+### Visão do Pizzaria: Entrega finalizada
+Entregador dá que a entrega é finalizada (tela anterior) e é registrada a taxa de entrega para o Entregador. <br/><br/>
 <img src="https://github.com/maisafolgueral/ps-delivery-pizza/blob/main/maisa/realizar-entrega--4%20v2.png?raw=true" height="550"><br/>
