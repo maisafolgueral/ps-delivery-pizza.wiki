@@ -30,7 +30,7 @@ A Pizzaria, após entrar nos dados da entrega, terá a opção de colocar o cód
 <img src="https://github.com/maisafolgueral/ps-delivery-pizza/blob/main/Raphael/fazer-checkin--1.png?raw=true" width="300px" />
 </div>
 
-Após o Entregador informar o código e a Pozzaria confirmar na tela anterior, o Entregador terá a visão dos dados do pedido para então confirmar e poder prosseguir com a entrega.
+Após o Entregador informar o código e a Pozzaria confirmar na tela anterior, o Entregador terá a visão dos dados do pedido para então confirmar e prosseguir com a entrega.
 
 <img src="https://github.com/maisafolgueral/ps-delivery-pizza/blob/main/Raphael/fazer-checkin--2_v2.png?raw=true" width="280px" />
 </div>
