@@ -3,7 +3,7 @@ Sou o Filipe Costa, estudante de ciência da computação na Universidade Presbi
 
 ## Especificação do Caso de Uso
 ### Caso de Uso - Solicitar Entrega
-![](https://github.com/maisafolgueral/ps-delivery-pizza/blob/main/Filipe/use-case--v3.png?raw=true)
+![](https://github.com/maisafolgueral/ps-delivery-pizza/blob/main/Filipe/use-case_main-flow--v5.png?raw=true)
 
 ### Regras de Negócio
 ![](https://github.com/maisafolgueral/ps-delivery-pizza/blob/main/Filipe/use-case_business-rules.png?raw=true)
