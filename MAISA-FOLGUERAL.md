@@ -16,6 +16,7 @@ Olá, sou a Maisa Folgueral, estudante do 4º semestre de Ciência da Computaç�
 
 ### Diagrama de Sequência 
 ![](https://github.com/maisafolgueral/ps-delivery-pizza/blob/main/maisa/Diagrama%20de%20Sequencia%20Detalhado%201.png?raw=true)
+[Para melhor visualização, clique aqui](https://github.com/maisafolgueral/ps-delivery-pizza/blob/main/maisa/Diagrama%20de%20Sequencia%20Detalhado%201.png?raw=true)
 
 ## Protótipo
 ### Tela do Entregador
