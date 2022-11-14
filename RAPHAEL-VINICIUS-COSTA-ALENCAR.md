@@ -23,7 +23,8 @@ Olá, me chamo Raphael Vinícius Costa Alencar, estou cursando Ciência da Compu
 ![](https://github.com/maisafolgueral/ps-delivery-pizza/blob/main/Raphael/Fluxo%20Alternativo%205.png?raw=true)
 
 ### Diagrama de Sequência 
-![](https://github.com/maisafolgueral/ps-delivery-pizza/blob/main/Raphael/Diagrama%20de%20Sequencia.jpg?raw=true)
+
+![](https://github.com/maisafolgueral/ps-delivery-pizza/blob/main/Raphael/Diagrama%20de%20Sequencia_v2.png?raw=true)
 
 ## Protótipo
 
