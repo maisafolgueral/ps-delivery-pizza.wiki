@@ -8,20 +8,19 @@ Olá, me chamo Raphael Vinícius Costa Alencar, estou cursando Ciência da Compu
 
 ### Caso de Uso - Fazer Check-in
 
-![](https://github.com/maisafolgueral/ps-delivery-pizza/blob/main/Raphael/Informa%C3%A7%C3%B5es_v4.png?raw=true)
+![](https://github.com/maisafolgueral/ps-delivery-pizza/blob/main/Raphael/Informa%C3%A7%C3%B5es_v5.png?raw=true)
 
 ### Regras de Negócios
 
-![](https://github.com/maisafolgueral/ps-delivery-pizza/blob/main/Raphael/Regras%20de%20Neg%C3%B3cios%203.png?raw=true)
+![](https://github.com/maisafolgueral/ps-delivery-pizza/blob/main/Raphael/Regras%20de%20Neg%C3%B3cios_v5.png?raw=true)
 
 ### Fluxo Principal
 
-![](https://github.com/maisafolgueral/ps-delivery-pizza/blob/main/Raphael/Fluxo%20Principal_v4.png?raw=true)
+![](https://github.com/maisafolgueral/ps-delivery-pizza/blob/main/Raphael/Fluxo%20Principal_v5.png?raw=true)
 
-### Fluxos Alternativos
+### Fluxo Alternativo
 
-![](https://github.com/maisafolgueral/ps-delivery-pizza/blob/main/Raphael/Fluxo%20Alternativo%203.png?raw=true)<br/>
-![](https://github.com/maisafolgueral/ps-delivery-pizza/blob/main/Raphael/Fluxo%20Alternativo%204.png?raw=true)
+![](https://github.com/maisafolgueral/ps-delivery-pizza/blob/main/Raphael/Fluxo%20Alternativo%205.png?raw=true)
 
 ### Diagrama de Sequência 
 ![](https://github.com/maisafolgueral/ps-delivery-pizza/blob/main/Raphael/Diagrama%20de%20Sequencia.jpg?raw=true)
