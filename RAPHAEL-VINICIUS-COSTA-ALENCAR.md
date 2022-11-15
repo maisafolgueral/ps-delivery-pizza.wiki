@@ -26,6 +26,9 @@ Olá, me chamo Raphael Vinícius Costa Alencar, estou cursando Ciência da Compu
 
 ![](https://github.com/maisafolgueral/ps-delivery-pizza/blob/main/Raphael/Diagrama%20de%20Sequencia_v2.png?raw=true)
 
+### Diagrama de Classe de Projeto 
+![](https://github.com/maisafolgueral/ps-delivery-pizza/blob/main/Raphael/Diagrama%20de%20Classe%20de%20Projeto.png?raw=true)
+
 ## Protótipo
 
 ### Tela da Pizzaria
@@ -34,11 +37,6 @@ Após a Pizzaria solicitar o Entregar e este chegar ao endereço dela, a Pizzari
 <img src="https://github.com/maisafolgueral/ps-delivery-pizza/blob/main/Raphael/fazer-checkin--1.png?raw=true" width="300px" />
 </div>
 
-### Tela do Entregador
-Após a Pizzaria informar o código do Entregador, ele terá acesso aos pedidos conforme tela abaixo.
-
-<img src="https://github.com/maisafolgueral/ps-delivery-pizza/blob/main/Raphael/fazer-checkin--2_v2.png?raw=true" width="280px" />
-</div>
 
 
 
