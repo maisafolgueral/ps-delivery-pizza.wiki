@@ -20,8 +20,11 @@ Olá, sou a Maisa Folgueral, estudante do 4º semestre de Ciência da Computaç�
 
 ## Protótipo
 ### Tela do Entregador
-Aqui é onde o Entregador inicia a entrega.<br/>
-Isto ocorre após o Check-in na pizzaria e a confirmação do pedido (Caso de Uso - Fazer Check-in).<br/><br/>
+Esta tela aparece quando o entregador é notificado que o pedido está pronto.<br/>
+Nesta tela ele confirma as informações do pedido.<br/><br/>
+<img src="https://github.com/maisafolgueral/ps-delivery-pizza/raw/main/Raphael/fazer-checkin--2_v2.png?raw=true" height="550"><br/>
+### Tela do Entregador
+Aqui é onde o Entregador inicia a entrega.<br/><br/>
 <img src="https://github.com/maisafolgueral/ps-delivery-pizza/blob/main/maisa/realizar-entrega--1.png?raw=true" height="550"><br/>
 ### Tela da Pizzaria
 Aqui é onde a Pizzaria acompanha o entregador a caminho.<br/>
