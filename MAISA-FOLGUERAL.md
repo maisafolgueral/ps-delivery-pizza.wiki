@@ -15,8 +15,10 @@ Olá, sou a Maisa Folgueral, estudante do 4º semestre de Ciência da Computaç�
 ![](https://github.com/maisafolgueral/ps-delivery-pizza/blob/main/maisa/Fluxo%20Alternativo%20-%20v4.1.png?raw=true)
 
 ### Diagrama de Sequência 
-![](https://github.com/maisafolgueral/ps-delivery-pizza/blob/main/maisa/Diagrama%20de%20Sequencia%20v2.1.png?raw=true)
-[Para melhor visualização, clique aqui](https://github.com/maisafolgueral/ps-delivery-pizza/blob/main/maisa/Diagrama%20de%20Sequencia%20v2.1.png?raw=true)
+![](https://github.com/maisafolgueral/ps-delivery-pizza/blob/main/maisa/diag%20seq%20v2.1.png?raw=true)
+
+### Diagrama de Classe de Projeto
+![](https://github.com/maisafolgueral/ps-delivery-pizza/blob/main/maisa/diag%20classe%20proj%20v1.png?raw=true)
 
 ## Protótipo
 ### Tela do Entregador
