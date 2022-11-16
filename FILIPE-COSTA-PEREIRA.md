@@ -21,6 +21,9 @@ Sou o Filipe Costa, estudante de ciência da computação na Universidade Presbi
 ### Diagrama de Sequência
 ![](https://github.com/maisafolgueral/ps-delivery-pizza/blob/main/Filipe/sequence-diagram--full--v2.jpg?raw=true)
 
+### Diagrama de Classe de Projeto
+![]()
+
 ## Protótipo
 
 ### Tela da Pizzaria
