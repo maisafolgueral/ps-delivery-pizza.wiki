@@ -19,10 +19,10 @@ Sou o Filipe Costa, estudante de ciência da computação na Universidade Presbi
 ![](https://github.com/maisafolgueral/ps-delivery-pizza/blob/main/Filipe/use-case_exc-flow_step-2--v2.png?raw=true)
 
 ### Diagrama de Sequência
-![](https://github.com/maisafolgueral/ps-delivery-pizza/blob/main/Filipe/sequence-diagram--full--v3.jpg?raw=true)
+![](https://github.com/maisafolgueral/ps-delivery-pizza/blob/main/Filipe/sequence-diagram--full--v5.jpg?raw=true)
 
 ### Diagrama de Classe de Projeto
-![](https://github.com/maisafolgueral/ps-delivery-pizza/blob/main/Filipe/project-class-diagram.jpg?raw=true)
+![](https://github.com/maisafolgueral/ps-delivery-pizza/blob/main/Filipe/project-class-diagram--v2.jpg?raw=true)
 
 ## Protótipo
 
